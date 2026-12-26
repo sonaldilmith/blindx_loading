@@ -86,13 +86,6 @@ Background videos must be `.webm` (VP8/VP9) — FiveM does not play MP4 video he
 
 ---
 
-## Escrow
-
-This resource is distributed with Cfx.re Asset Escrow. `html/config.js` is unlocked for
-editing; the server script is protected. Do not modify or redistribute the resource.
-
----
-
 ## Credits
 
 Created by BLIND X.

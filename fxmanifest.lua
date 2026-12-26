@@ -3,7 +3,7 @@ game 'gta5'
 lua54 'yes'
 
 name 'blindx_loading'
-author 'BLIND X'
+author 'Sonal Dilmith / BLIND X'
 description 'BLIND X Loading Screen - Modern & Fully Customizable FiveM Loading Screen'
 version '1.0.0'
 
@@ -21,8 +21,4 @@ files {
     'html/assets/music/*.mp3',
     'html/assets/img/*',
     'html/assets/**/*'
-}
-
-escrow_ignore {
-    'html/config.js'
 }
