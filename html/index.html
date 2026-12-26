@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLIND X Loading</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-mode="video">
+
+    <div id="boot">
+        <div class="boot-inner">
+            <img id="bootLogo" alt="">
+            <div class="boot-name" id="bootName">BLIND X</div>
+            <div class="boot-line"><i></i></div>
+        </div>
+    </div>
+
+    <div id="bg">
+        <div class="bg-clean">
+            <div class="aurora a1"></div>
+            <div class="aurora a2"></div>
+            <div class="aurora a3"></div>
+            <div class="grid"></div>
+        </div>
+        <div class="bg-video" id="bgVideo">
+            <video id="vidA" muted playsinline preload="auto"></video>
+            <video id="vidB" muted playsinline preload="auto"></video>
+        </div>
+        <div class="bg-shade"></div>
+        <div class="bg-scan"></div>
+        <div class="bg-noise"></div>
+    </div>
+
+    <div id="app">
+
+        <header class="topbar">
+            <div class="brand">
+                <img id="brandLogo" alt="">
+                <div class="brand-text">
+                    <span id="brandName">BLIND X</span>
+                    <small id="brandSub">ROLEPLAY</small>
+                </div>
+            </div>
+
+            <nav class="tabs" id="tabs"></nav>
+
+            <div class="top-right">
+                <div class="online" id="online"><i></i><span id="onlineText"></span></div>
+                <div class="socials" id="socials"></div>
+                <div class="clock">
+                    <span id="clockTime">00:00</span>
+                    <small id="clockDate"></small>
+                </div>
+            </div>
+        </header>
+
+        <main class="stage">
+            <section class="hero">
+                <div class="hero-badge"><span class="dot"></span><span id="heroBadge"></span></div>
+                <h1 class="hero-title">
+                    <span class="t1" id="heroTitle">BLIND X</span>
+                    <span class="t2" id="heroSub">ROLEPLAY</span>
+                </h1>
+                <p class="hero-tagline" id="heroTagline"></p>
+                <div class="welcome"><span id="welcomeText">Welcome,</span> <b id="playerName">Citizen</b></div>
+                <div class="tip-card" id="tipCard">
+                    <div class="tip-head">
+                        <span class="tip-label">// TIP</span>
+                        <span class="tip-index" id="tipIndex">01 / 01</span>
+                    </div>
+                    <p class="tip-text" id="tipText"></p>
+                    <div class="tip-bar"><i id="tipBar"></i></div>
+                </div>
+            </section>
+
+            <aside class="panel" id="panel">
+                <div class="panel-head">
+                    <div>
+                        <small id="panelKicker"></small>
+                        <h2 id="panelTitle"></h2>
+                    </div>
+                    <button class="icon-btn" id="panelClose" title="Close (Esc)"></button>
+                </div>
+                <div class="panel-body" id="panelBody"></div>
+            </aside>
+        </main>
+
+        <footer class="dock">
+            <div class="loader">
+                <div class="loader-top">
+                    <div class="loader-status">
+                        <span class="spinner"></span>
+                        <div class="loader-text">
+                            <small>STATUS</small>
+                            <p id="statusText">Connecting to server...</p>
+                            <code id="logText">Waiting for game...</code>
+                        </div>
+                    </div>
+                    <div class="loader-pct"><span id="pctNum">00</span><i>%</i></div>
+                </div>
+                <div class="segs" id="segs"></div>
+                <div class="loader-foot">
+                    <div class="stages" id="stages"></div>
+                    <div class="elapsed">ELAPSED <b id="elapsed">00:00</b></div>
+                </div>
+            </div>
+
+            <div class="player" id="player">
+                <div class="disc"><img id="discImg" alt=""></div>
+                <div class="player-main">
+                    <div class="track">
+                        <div class="track-meta">
+                            <small class="now">NOW PLAYING <em id="trackIndex"></em></small>
+                            <p id="trackName">—</p>
+                            <span id="trackArtist"></span>
+                        </div>
+                        <div class="viz" id="viz"></div>
+                    </div>
+                    <div class="seek">
+                        <span id="tCur">0:00</span>
+                        <div class="seek-bar" id="seekBar"><i id="seekFill"></i></div>
+                        <span id="tDur">0:00</span>
+                    </div>
+                    <div class="controls">
+                        <button class="ctl" id="btnPrev" title="Previous (←)"></button>
+                        <button class="ctl play" id="btnPlay" title="Play / Pause (Space)"></button>
+                        <button class="ctl" id="btnNext" title="Next (→)"></button>
+                        <div class="vol">
+                            <button class="ctl" id="btnMute" title="Mute (M)"></button>
+                            <input type="range" id="volRange" min="0" max="100" value="35">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <div class="rail" id="rail">
+            <button class="rail-btn" id="btnMode"></button>
+            <button class="rail-btn" id="btnVideo"></button>
+            <button class="rail-btn" id="btnVideoSound"></button>
+            <span class="rail-sep"></span>
+            <button class="rail-btn" id="btnHide"></button>
+        </div>
+    </div>
+
+    <div class="cine-catch" id="cineCatch"></div>
+    <div class="cine-hint">Press <kbd>H</kbd> or click anywhere to show UI <span class="cine-pct" id="cinePct">0%</span></div>
+    <div class="mini-bar"><i></i></div>
+
+    <audio id="audio" preload="auto"></audio>
+
+    <script src="config.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
+
